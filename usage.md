@@ -67,5 +67,5 @@ jobs:
     - name: deps
       run: cargo install cargo-audit zuu 
     - name: zuu
-      run: git clone <repo_url> app && cd app &&  git checkout "${GITHUB_REF##*/}"  && zuu &&  exit 0 || exit 1
+      run: git clone <repo_url> app && cd app &&  git checkout "${GITHUB_REF##*/}"  && zuu
 ```
