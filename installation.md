@@ -16,51 +16,5 @@ cargo install cargo-audit zuu
 paru -S zuu
 ```
 
-## Using docker compose
 
-```yaml
-version: '3'
-services:
-  zuu:
-    environment:
-      TERM: xterm-color
-    image: taishingi/zuu:latest
-    volumes:
-      - .:/app
-```
-
-### Run tests
-
-```bash
-docker-compose up
-```
-
-### Stop tests container
-
-```bash
-docker-compose down
-```
-
-## GitHub workflow
-
-```yaml
-name: zuu
-on:
-  push:
-    branches: [ "master" , "develop" ]
-  pull_request:
-    branches: [ "master" , "develop"  ]
-env:
-  CARGO_TERM_COLOR: always
-  TERM: xterm-256color
-jobs:
-  zuu:
-    runs-on: ubuntu-latest
-    steps:
-    - uses: actions/checkout@v3
-    - name: deps
-      run: cargo install cargo-audit zuu 
-    - name: zuu
-      run: git clone https://github.com/otechdo/zuu && cd zuu &&  git checkout "${GITHUB_REF##*/}"  && zuu &&  exit 0 || exit 1
-```
 
