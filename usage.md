@@ -1,9 +1,5 @@
 Use `zuu init` first and use your versioning tools.
 
-## Supported versioning
-
-- Git
-- Mercurial
 
 ## Track repository
 
