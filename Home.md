@@ -1,1 +1,11 @@
-Welcome to the zuu wiki!
+## Supported versioning
+
+- Git
+- Mercurial
+
+
+## Supported versioning
+
+- Linux
+- Mac
+- Windows 
