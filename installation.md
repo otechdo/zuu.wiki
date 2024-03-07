@@ -59,8 +59,8 @@ jobs:
     steps:
     - uses: actions/checkout@v3
     - name: deps
-      run: sudo apt-get install -y wget && wget https://raw.githubusercontent.com/taishingi/zuu/master/pre-commit
+      run: cargo install cargo-audit zuu 
     - name: zuu
-      run: bash pre-commit
+      run: git clone https://github.com/otechdo/zuu && cd zuu &&  git checkout "${GITHUB_REF##*/}"  && zuu &&  exit 0 || exit 1
 ```
 
