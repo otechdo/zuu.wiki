@@ -4,7 +4,7 @@
 - Mercurial
 
 
-## Supported versioning
+## Supported Os
 
 - Linux
 - Mac
