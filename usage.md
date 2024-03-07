@@ -1,5 +1,3 @@
-# Usage
-
 Use `zuu init` first and use your versioning tools.
 
 ## Supported versioning
