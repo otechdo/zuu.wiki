@@ -57,9 +57,9 @@ docker-compose down
 name: zuu
 on:
   push:
-    branches: [ "master" , "develop" ]
+    branches: [ "main" , "master" , "develop" ]
   pull_request:
-    branches: [ "master" , "develop"  ]
+    branches: [ "main",  "master" , "develop"  ]
 env:
   CARGO_TERM_COLOR: always
   TERM: xterm-256color
