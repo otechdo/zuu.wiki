@@ -22,6 +22,14 @@ zuu
 zuu --watch
 ```
 
+### Files
+
+- `zuu.pkr.hcl`   Use packer
+- `docker-compose.yml`  Use docker
+- `Cargo.toml`  Use zuu for rust 
+- `go.mod`  Use zuu for go   
+
+
 ## Using docker compose
 
 ```yaml
