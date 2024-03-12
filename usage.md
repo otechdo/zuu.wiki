@@ -11,7 +11,7 @@ zuu init
 ## Hook call by they command
 
 ```sh
-git add .
+git|hg add .
 git|hg commit -m "commit msg"
 ```
 
