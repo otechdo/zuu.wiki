@@ -15,20 +15,20 @@ git|hg add .
 git|hg commit -m "commit msg"
 ```
 
-## Detect language
+## Detect language
 
 ```bash
 zuu
 zuu --watch
 ```
 
-## Rust language
+## Rust language checkup
 
 ```bash
 zuu --rust
 ```
 
-## Go language
+## Go language checkup
 
 ```bash
 zuu --go
@@ -53,7 +53,7 @@ services:
     image: taishingi/zuu:latest
     volumes:
       - .:/app
-    entrypoint: ["/zuu.sh"]
+    entrypoint: ["/app/zuu.sh"]
 ```
 
 ### Run tests
