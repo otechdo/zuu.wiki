@@ -41,6 +41,7 @@ services:
     image: taishingi/zuu:latest
     volumes:
       - .:/app
+    entrypoint: ["/zuu.sh"]
 ```
 
 ### Run tests
