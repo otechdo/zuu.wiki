@@ -15,22 +15,20 @@ git|hg add .
 git|hg commit -m "commit msg"
 ```
 
-## Manual usage
-
-### Detect language
+## Detect language
 
 ```bash
 zuu
 zuu --watch
 ```
 
-### Rust language
+## Rust language
 
 ```bash
 zuu --rust
 ```
 
-### Go language
+## Go language
 
 ```bash
 zuu --go
