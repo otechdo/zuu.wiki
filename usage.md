@@ -26,12 +26,14 @@ zuu --watch
 
 ```bash
 zuu --rust
+zuu --rust --watch
 ```
 
 ## Go language checkup
 
 ```bash
 zuu --go
+zuu --go --watch
 ```
 
 
