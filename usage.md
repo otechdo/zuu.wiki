@@ -17,10 +17,25 @@ git|hg commit -m "commit msg"
 
 ## Manual usage
 
+### Detect language
+
 ```bash
 zuu
 zuu --watch
 ```
+
+### Rust language
+
+```bash
+zuu --rust
+```
+
+### Go language
+
+```bash
+zuu --go
+```
+
 
 ### Files
 
