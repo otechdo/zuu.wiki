@@ -4,6 +4,20 @@
 cargo install cargo-audit zuu 
 ```
 
+## Helper scripts
+
+
+### Rust
+
+```bash
+wget https://raw.githubusercontent.com/otechdo/zuu/main/scripts/zuu-rust && install -m 755 zuu-rust /usr/bin/zuu-rust
+```
+### Go
+
+```bash
+wget https://raw.githubusercontent.com/otechdo/zuu/main/scripts/zuu-go && install -m 755 zuu-go /usr/bin/zuu-go
+```
+
 ## Archlinux install
 
 ![Aur version](https://img.shields.io/aur/version/zuu?style=social "Aur version")
