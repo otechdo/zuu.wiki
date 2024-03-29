@@ -22,21 +22,6 @@ zuu
 zuu --watch
 ```
 
-## Rust language checkup
-
-```bash
-zuu --rust
-zuu --rust --watch
-```
-
-## Go language checkup
-
-```bash
-zuu --go
-zuu --go --watch
-```
-
-
 ### Files
 
 - `docker-compose.yml`  Use docker
