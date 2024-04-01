@@ -3,7 +3,7 @@
 ## Watch mode
 
 ```bash
-cargo-watch  -q -- zuu 
+cargo-watch -q -- zuu 
 ```
 
 ## One shot mode
