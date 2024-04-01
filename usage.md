@@ -1,5 +1,16 @@
-Use `zuu init` first and use your versioning tools.
+# Manual usage
 
+## Watch mode
+
+```bash
+cargo-watch  -q -- zuu 
+```
+
+## One shot mode
+
+```bash
+zuu
+```
 
 ## Track repository
 
@@ -13,13 +24,6 @@ zuu init
 ```sh
 git|hg add .
 git|hg commit -m "commit msg"
-```
-
-## Detect language
-
-```bash
-zuu
-zuu --watch
 ```
 
 ### Files
