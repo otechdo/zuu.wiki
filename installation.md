@@ -1,7 +1,7 @@
 [![zuu](https://github.com/otechdo/zuu/actions/workflows/zuu.yml/badge.svg?branch=main)](https://github.com/otechdo/zuu/actions/workflows/zuu.yml)
 
 ```bash
-cargo install cargo-audit zuu 
+cargo install cargo-audit zuu cargo-auditable cargo-deny
 ```
 
 ## Archlinux install
